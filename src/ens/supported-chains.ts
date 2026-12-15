@@ -43,6 +43,7 @@ export enum Chain {
   fil = 'fil',
   icp = 'icp',
   vara = 'vara',
+  robinhood = 'robinhood',
 }
 
 const CHAIN_LABELS: Record<string, string> = {
@@ -77,6 +78,7 @@ const CHAIN_LABELS: Record<string, string> = {
   [Chain.fil]: 'Filecoin',
   [Chain.icp]: 'Internet Computer',
   [Chain.vara]: 'Vara Network',
+  [Chain.robinhood]: 'Robinhood Chain',
 };
 
 function buildSupportedChains(): SupportedChain[] {
